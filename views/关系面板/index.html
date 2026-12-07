@@ -1,38 +1,66 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="mist">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>关系识别</title>
 <link rel="stylesheet" href="./app.css">
 </head>
-<body>
-<div class="shell">
+<body class="booting">
 
-  <aside class="nav">
-    <div class="nav-head">
-      <span class="nav-title">关系识别</span>
-      <span class="nav-ver" id="navVer">user_tag</span>
-    </div>
-    <div class="nav-body" id="nav"></div>
-    <div class="nav-foot">
-      <span id="navStatus" class="dot-idle">连接中</span>
-      <button class="btn btn-ghost btn-sm" id="btnReload" title="重新拉取数据">重载</button>
-    </div>
-  </aside>
-
-  <main class="main">
-    <header class="bar">
-      <h1 id="viewTitle">用户关系</h1>
-      <div class="bar-side">
-        <span id="viewHint" class="hint"></span>
-      </div>
-    </header>
-    <div class="banner" id="banner" hidden></div>
-    <section class="view" id="view"></section>
-  </main>
-
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-inner">
+    <div class="intro-mark"><span></span><span></span><span></span></div>
+    <div class="intro-title">关系识别</div>
+    <div class="intro-sub">人格 · 用户 · 关系档案</div>
+    <div class="intro-line"><i></i></div>
+    <div class="intro-foot">正在整理档案</div>
+  </div>
 </div>
+
+<div class="app" id="app">
+  <div class="shell">
+
+    <aside class="nav">
+      <div class="nav-head">
+        <div class="nav-brand">
+          <span class="brand-dot"></span>
+          <span>关系识别</span>
+        </div>
+        <div class="nav-ver" id="navVer">user_tag</div>
+      </div>
+
+      <div class="nav-body" id="nav"></div>
+
+      <div class="nav-foot">
+        <span id="navStatus" class="status">连接中</span>
+        <button class="btn btn-quiet btn-sm" id="btnReload" type="button">重载</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="top-text">
+          <h1 id="viewTitle">总览</h1>
+          <p id="viewHint" class="sub">人格 → 用户 → 关系</p>
+        </div>
+        <div class="top-side">
+          <label class="scope-picker" title="关系档案按 AstrBot 人格分开保存">
+            <span>人格</span>
+            <select id="scopeSelect"></select>
+          </label>
+        </div>
+      </header>
+
+      <div class="banner" id="banner" hidden></div>
+      <section class="view" id="view" aria-live="polite"></section>
+    </main>
+
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
 <script src="./app.js"></script>
 </body>
 </html>

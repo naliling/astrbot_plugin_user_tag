@@ -1,8 +1,8 @@
 name: astrbot_plugin_user_tag
 display_name: 关系识别
 short_desc: 说一句你们是什么关系，下一句 AI 就按这个关系说话
-desc: 说一句「设置关系 恋人」，下一句它就把你当恋人说话；139 种预设关系分 9 类，不够就自己编一个名字。另带一个网页面板：改关系、翻变更历史、调注入模板。
-version: 2.6.2
+desc: 说一句「设置关系 恋人」，下一句它就把你当恋人说话；139 种预设关系分 9 类，档案按人格分开记，主关系、性情、设定、五个刻度加一句关系核心，公开和私下两层可分开。另带一个毛玻璃网页面板：总览、人格、用户、关系库、旧数据。
+version: 3.0.6
 author: 娜莉灵
 repo: https://github.com/naliling/astrbot_plugin_user_tag
 astrbot_version: ">=4.0.0"
